@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logo GEOTIN">
+  <rect width="64" height="64" rx="16" fill="#4C1D95"/>
+  <circle cx="32" cy="32" r="22" fill="#FFD400"/>
+  <!-- Topographic / geodetic latitude-longitude arcs -->
+  <ellipse cx="32" cy="32" rx="11" ry="22" fill="none" stroke="#4C1D95" stroke-width="2.75"/>
+  <line x1="10" y1="32" x2="54" y2="32" stroke="#4C1D95" stroke-width="2.75"/>
+  <path d="M13.5 21.5C19 25 25.3 26.8 32 26.8s13-1.8 18.5-5.3" fill="none" stroke="#4C1D95" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M13.5 42.5C19 39 25.3 37.2 32 37.2s13 1.8 18.5 5.3" fill="none" stroke="#4C1D95" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Geodetic triangulation benchmark marker -->
+  <polygon points="32,16 42,35 22,35" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="32" cy="29" r="3" fill="#FFD400"/>
+</svg>
