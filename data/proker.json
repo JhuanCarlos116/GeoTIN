@@ -1,0 +1,311 @@
+{
+  "meta": {
+    "periode": "2026",
+    "organisasi": "HMTG UNDIP",
+    "totalTargetProker": 16,
+    "pengumumanCepat": "Pendaftaran Panitia Geoversity 2026 dibuka hingga 25 Desember 2026 — cek panduan di halaman detail!",
+    "kontakEmail": "media@hmtg-undip.example",
+    "instagram": "@hmtgundip",
+    "infoLain": [
+      {
+        "kategori": "Akademik",
+        "judul": "Jadwal Asistensi Praktikum Ilmu Ukur Tanah & GNSS Semester Genap",
+        "ringkasan": "Daftar pembagian asisten dan ruang laboratorium sudah dapat diakses melalui papan informasi Departemen Teknik Geodesi.",
+        "labelAksi": "Lihat Timeline",
+        "url": "timeline.html"
+      },
+      {
+        "kategori": "Aspirasi",
+        "judul": "Kotak Aspirasi Mahasiswa (SUARA GEODESI) Periode 2026",
+        "ringkasan": "Sampaikan saran fasilitas lab, alat ukur, maupun pelaksanaan program kerja HMTG secara aman dan konstruktif.",
+        "labelAksi": "Buka Kanal",
+        "url": "dokumentasi.html"
+      },
+      {
+        "kategori": "Kalender",
+        "judul": "Rekap Agenda & Arsip Berita Acara HMTG UNDIP 2026",
+        "ringkasan": "Semua dokumentasi foto dan laporan ringkas kegiatan tahunan tersimpan terpusat agar mudah dirujuk ulang oleh civitas.",
+        "labelAksi": "Buka Arsip",
+        "url": "dokumentasi.html"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "geoversity-2026",
+      "judul": "Geoversity 2026: Dies Natalis Teknik Geodesi UNDIP",
+      "subjudul": "Rangkaian seminar nasional, kompetisi spasial, dan malam puncak peringatan Dies Natalis.",
+      "tipe": "proker",
+      "kategori": "Seminar & Perayaan",
+      "status": "ongoing",
+      "isFeatured": true,
+      "isRelevant": true,
+      "bidang": "KMI & Acara",
+      "penanggungJawab": "Raka Pratama (Geodesi 2023)",
+      "tanggalMulai": "2026-12-15",
+      "tanggalSelesai": "2026-12-28",
+      "bulan": "Desember",
+      "lokasi": "Gedung Prof. Soedarto & Lingkungan FT UNDIP, Tembalang",
+      "gambarUtama": "assets/images/geoversity-cover.jpg",
+      "ringkasan": "Perayaan tahunan Teknik Geodesi UNDIP yang mempertemukan mahasiswa, dosen, alumni, serta praktisi industri geospasial nasional.",
+      "kontenLengkap": [
+        "Geoversity 2026 merupakan puncak rangkaian peringatan Dies Natalis Departemen Teknik Geodesi Universitas Diponegoro. Mengusung tema \"Spasial Berkelanjutan untuk Indonesia Resilien\", kegiatan tahun ini mengintegrasikan diskusi ilmiah, pameran inovasi pemetaan, dan kompetisi nasional.",
+        "Selama dua pekan penuh, mahasiswa dapat mengikuti seminar utama bersama narasumber dari Badan Informasi Geospasial (BIG) dan praktisi industri survei modern, expo tugas akhir serta teknologi drone LiDAR, hingga malam puncak apresiasi mahasiswa.",
+        "Seluruh civitas akademik dan masyarakat umum dapat memantau jadwal tiap sub-acara melalui portal GEOTIN ini serta melakukan registrasi kehadiran melalui tautan pendaftaran resmi yang tersedia."
+      ],
+      "dokumentasi": [
+        {
+          "url": "assets/images/geoversity-cover.jpg",
+          "caption": "Pembukaan Geoversity 2026 dan sesi seminar utama di auditorium FT UNDIP."
+        },
+        {
+          "url": "assets/images/alumni-talkshow.jpg",
+          "caption": "Diskusi panel lintas generasi bersama alumni praktisi geospasial."
+        },
+        {
+          "url": "assets/images/kompetisi-spasial.jpg",
+          "caption": "Zona pameran karya peta tematik dan model 3D elevasi mahasiswa."
+        }
+      ],
+      "linkAksi": {
+        "label": "Daftar Peserta / Unduh Guidebook",
+        "url": "https://undip.ac.id"
+      }
+    },
+    {
+      "id": "oprec-survey-team-2027",
+      "judul": "Open Recruitment Tim Survei & Pemetaan Lapangan 2027",
+      "subjudul": "Pelatihan intensif Total Station, GNSS RTK, dan pemrosesan drone fotogrametri.",
+      "tipe": "proker",
+      "kategori": "Pelatihan",
+      "status": "ongoing",
+      "isFeatured": false,
+      "isRelevant": true,
+      "bidang": "Riset & Keilmuan",
+      "penanggungJawab": "Nadia Larasati (Geodesi 2023)",
+      "tanggalMulai": "2026-12-10",
+      "tanggalSelesai": "2026-12-26",
+      "bulan": "Desember",
+      "lokasi": "Pelataran Gedung Teknik Geodesi & Lapangan Widya Puraya",
+      "gambarUtama": "assets/images/surveying-campus.jpg",
+      "ringkasan": "Rekrutmen terbuka bagi mahasiswa angkatan 2024–2026 untuk mengasah keterampilan survei terestris dan kolaborasi proyek riset kampus.",
+      "kontenLengkap": [
+        "Tim Survei & Pemetaan Lapangan HMTG UNDIP kembali membuka kesempatan bagi mahasiswa aktif Teknik Geodesi yang ingin memperdalam penguasaan alat ukur modern secara langsung di luar jam praktikum reguler.",
+        "Peserta terpilih akan mendapatkan sesi pendampingan penggunaan Total Station, pengukuran poligon dan sipat datar presisi, survei GNSS RTK, serta workflow pemrosesan citra UAV untuk kebutuhan pemetaan kampus maupun pengabdian masyarakat.",
+        "Kuota pendaftar periode ini dibatasi untuk 35 peserta aktif agar rasio penggunaan alat dan pendampingan mentor tetap optimal. Pendaftaran berkas ditutup pada 26 Desember 2026 pukul 23.59 WIB."
+      ],
+      "dokumentasi": [
+        {
+          "url": "assets/images/surveying-campus.jpg",
+          "caption": "Simulasi pembidikan sudut dan jarak menggunakan Total Station di area kampus Tembalang."
+        },
+        {
+          "url": "assets/images/pengabdian-desa.jpg",
+          "caption": "Penerapan pengukuran GNSS RTK dan misi terbang drone pada sesi lapangan."
+        }
+      ],
+      "linkAksi": {
+        "label": "Isi Formulir Pendaftaran",
+        "url": "https://undip.ac.id"
+      }
+    },
+    {
+      "id": "geospatial-career-expo-2027",
+      "judul": "Geospatial Career & Alumni Sharing 2027",
+      "subjudul": "Bedah jalur karier di sektor pertambangan, migas, konsultan GIS, dan instansi nasional.",
+      "tipe": "proker",
+      "kategori": "Seminar",
+      "status": "upcoming",
+      "isFeatured": false,
+      "isRelevant": false,
+      "bidang": "PSDM",
+      "penanggungJawab": "Dimas Arya Nugroho (Geodesi 2023)",
+      "tanggalMulai": "2027-01-18",
+      "tanggalSelesai": "2027-01-19",
+      "bulan": "Januari",
+      "lokasi": "Aula Dekanat Fakultas Teknik UNDIP, Tembalang",
+      "gambarUtama": "assets/images/alumni-talkshow.jpg",
+      "ringkasan": "Forum interaksi dua hari bersama alumni Teknik Geodesi UNDIP dari industri geospasial, termasuk sesi review CV dan portofolio peta.",
+      "kontenLengkap": [
+        "Geospatial Career & Alumni Sharing 2027 dirancang untuk mempersiapkan mahasiswa tingkat menengah dan akhir menghadapi transisi menuju dunia kerja maupun studi lanjut di bidang geodesi dan geomatika.",
+        "Agenda hari pertama menghadirkan talkshow panel mengenai prospek teknologi WebGIS, hidrografi lepas pantai, serta geodesi satelit. Hari kedua diisi klinik review CV, simulasi wawancara teknis, dan sesi networking langsung bersama perwakilan perusahaan mitra.",
+        "Pendaftaran sesi klinik CV dibuka mulai awal Januari 2027 melalui kanal informasi resmi HMTG UNDIP."
+      ],
+      "dokumentasi": [
+        {
+          "url": "assets/images/alumni-talkshow.jpg",
+          "caption": "Arsip suasana talkshow karier bersama alumni Teknik Geodesi UNDIP tahun sebelumnya."
+        }
+      ],
+      "linkAksi": {
+        "label": "Lihat Jadwal Pra-Registrasi",
+        "url": "https://undip.ac.id"
+      }
+    },
+    {
+      "id": "workshop-webgis-interaktif-2027",
+      "judul": "Bootcamp WebGIS & Penginderaan Jauh Modern",
+      "subjudul": "Pelatihan praktis membangun peta interaktif berbasis cloud dan analisis citra satelit.",
+      "tipe": "proker",
+      "kategori": "Workshop",
+      "status": "upcoming",
+      "isFeatured": false,
+      "isRelevant": false,
+      "bidang": "Riset & Keilmuan",
+      "penanggungJawab": "Alya Safira (Geodesi 2024)",
+      "tanggalMulai": "2027-02-06",
+      "tanggalSelesai": "2027-02-07",
+      "bulan": "Februari",
+      "lokasi": "Laboratorium GIS & Komputasi Spasial, Teknik Geodesi UNDIP",
+      "gambarUtama": "assets/images/gis-workshop.jpg",
+      "ringkasan": "Kelas praktik intensif pengolahan citra Sentinel-2, klasifikasi tutupan lahan, serta publikasi dashboard peta interaktif untuk portofolio.",
+      "kontenLengkap": [
+        "Seiring meningkatnya kebutuhan publikasi data spasial berbasis web, Bootcamp WebGIS 2027 membekali peserta dengan keterampilan mengolah citra satelit multispektral hingga mempublikasikannya dalam antarmuka peta interaktif.",
+        "Materi disusun berjenjang mulai dari persiapan data vektor/raster di QGIS, otomasi indeks vegetasi dan suhu permukaan, hingga integrasi layanan GeoJSON ke aplikasi web ringan.",
+        "Setiap peserta wajib membawa laptop dengan perangkat lunak yang tercantum pada panduan teknis satu minggu sebelum acara dimulai."
+      ],
+      "dokumentasi": [
+        {
+          "url": "assets/images/gis-workshop.jpg",
+          "caption": "Suasana pelatihan analisis citra satelit dan tata ruang di Laboratorium GIS."
+        }
+      ],
+      "linkAksi": {
+        "label": "Unduh Silabus Bootcamp",
+        "url": "https://undip.ac.id"
+      }
+    },
+    {
+      "id": "berita-gis-workshop-nov-2026",
+      "judul": "Berita Acara: Workshop GIS Dasar & Layout Peta Tematik",
+      "subjudul": "Diikuti 94 mahasiswa lintas angkatan dengan luaran peta kerawanan banjir Semarang.",
+      "tipe": "berita",
+      "kategori": "Workshop",
+      "status": "completed",
+      "isFeatured": false,
+      "isRelevant": false,
+      "bidang": "Riset & Keilmuan",
+      "penanggungJawab": "Fajar Hidayat (Geodesi 2024)",
+      "tanggalMulai": "2026-11-14",
+      "tanggalSelesai": "2026-11-14",
+      "bulan": "November",
+      "lokasi": "Laboratorium Kartografi & SIG FT UNDIP",
+      "gambarUtama": "assets/images/gis-workshop.jpg",
+      "ringkasan": "Workshop satu hari ini berhasil memproduksi lebih dari 80 layout peta tematik berstandar kartografi yang siap dipakai untuk riset maupun lomba.",
+      "kontenLengkap": [
+        "Pada Sabtu, 14 November 2026, Bidang Riset & Keilmuan HMTG UNDIP sukses menyelenggarakan Workshop GIS Dasar & Layout Peta Tematik yang diikuti oleh 94 mahasiswa Teknik Geodesi dari angkatan 2024 hingga 2026.",
+        "Peserta mempraktikkan digitasi fitur hidrologi, pengolahan parameter curah hujan dan kemiringan lereng, serta teknik pewarnaan kartografis yang ramah pembaca. Seluruh peserta menyelesaikan satu studi kasus peta kerawanan banjir kawasan pesisir Semarang.",
+        "Hasil kurasi lima peta terbaik telah diarsipkan pada papan informasi laboratorium dan menjadi referensi awal bagi mahasiswa yang akan mengikuti kompetisi nasional kartografi."
+      ],
+      "dokumentasi": [
+        {
+          "url": "assets/images/gis-workshop.jpg",
+          "caption": "Peserta mempraktikkan pengolahan data raster dan layout peta di laboratorium."
+        },
+        {
+          "url": "assets/images/kompetisi-spasial.jpg",
+          "caption": "Contoh referensi peta kontur dan evaluasi visual kartografis."
+        }
+      ],
+      "linkAksi": null
+    },
+    {
+      "id": "pengabdian-pemetaan-desa-2026",
+      "judul": "Berita Acara: Pengabdian Pemetaan Batas Desa Kandri",
+      "subjudul": "Kolaborasi HMTG UNDIP bersama perangkat kelurahan dalam pemutakhiran peta wilayah.",
+      "tipe": "berita",
+      "kategori": "Pengabdian",
+      "status": "completed",
+      "isFeatured": false,
+      "isRelevant": false,
+      "bidang": "Pengabdian Masyarakat",
+      "penanggungJawab": "Bintang Mahendra (Geodesi 2022)",
+      "tanggalMulai": "2026-10-18",
+      "tanggalSelesai": "2026-10-20",
+      "bulan": "Oktober",
+      "lokasi": "Desa Wisata Kandri, Gunungpati, Semarang",
+      "gambarUtama": "assets/images/pengabdian-desa.jpg",
+      "ringkasan": "Tim pengabdian memetakan fasilitas umum, jalur wisata, dan titik rawan longsor menggunakan GNSS RTK serta wahana drone UAV.",
+      "kontenLengkap": [
+        "Program Pengabdian Masyarakat bertajuk Geodesi Mengabdi 2026 dilaksanakan selama tiga hari di kawasan Desa Wisata Kandri, Semarang, bersama 28 relawan mahasiswa dan dua dosen pembimbing.",
+        "Rangkaian kegiatan mencakup pengumpulan koordinat batas fasilitas publik dengan GNSS RTK, pengambilan foto udara menggunakan drone untuk menghasilkan ortofoto beresolusi tinggi, serta sosialisasi pembacaan peta digital kepada karang taruna dan perangkat desa.",
+        "Luaran berupa peta cetak ukuran A0 dan paket basis data spasial sederhana telah diserahterimakan secara resmi guna mendukung perencanaan pariwisata berkelanjutan di tingkat lokal."
+      ],
+      "dokumentasi": [
+        {
+          "url": "assets/images/pengabdian-desa.jpg",
+          "caption": "Pengukuran titik kontrol lapangan dengan GNSS RTK dan persiapan misi drone UAV."
+        },
+        {
+          "url": "assets/images/surveying-campus.jpg",
+          "caption": "Validasi sudut dan jarak pada titik referensi pengamatan."
+        }
+      ],
+      "linkAksi": null
+    },
+    {
+      "id": "kompetisi-kartografi-nasional-2026",
+      "judul": "Berita Acara: Final National Map & Spatial Challenge 2026",
+      "subjudul": "12 tim finalis dari 9 perguruan tinggi mempresentasikan inovasi peta tematik interaktif.",
+      "tipe": "berita",
+      "kategori": "Kompetisi",
+      "status": "completed",
+      "isFeatured": false,
+      "isRelevant": false,
+      "bidang": "KMI & Acara",
+      "penanggungJawab": "Citra Wulandari (Geodesi 2023)",
+      "tanggalMulai": "2026-09-26",
+      "tanggalSelesai": "2026-09-27",
+      "bulan": "September",
+      "lokasi": "Hall Engineering Building, Fakultas Teknik UNDIP",
+      "gambarUtama": "assets/images/kompetisi-spasial.jpg",
+      "ringkasan": "Ajang kompetisi kartografi dan analisis spasial mahasiswa tingkat nasional yang menyoroti isu ketahanan iklim dan tata ruang pesisir.",
+      "kontenLengkap": [
+        "National Map & Spatial Challenge (NMSC) 2026 menutup babak penyisihan yang diikuti 68 tim mahasiswa dari berbagai provinsi dengan memilih 12 tim terbaik untuk tampil di kampus Tembalang.",
+        "Dewan juri yang terdiri atas dosen Teknik Geodesi UNDIP dan perwakilan asosiasi kartografi menilai ketepatan proyeksi, kejelasan informasi tematik, kreativitas visual, serta relevansi solusi bagi pemangku kebijakan.",
+        "Dokumentasi karya para finalis kini dihimpun sebagai arsip inspirasi bagi mahasiswa yang tertarik mendalami desain informasi geospasial."
+      ],
+      "dokumentasi": [
+        {
+          "url": "assets/images/kompetisi-spasial.jpg",
+          "caption": "Kurasi peta kontur dan model elevasi 3D dari para tim finalis."
+        },
+        {
+          "url": "assets/images/geoversity-cover.jpg",
+          "caption": "Sesi penganugerahan pemenang di hadapan civitas akademik."
+        }
+      ],
+      "linkAksi": null
+    },
+    {
+      "id": "rapat-kerja-kominfo-geotin-2026",
+      "judul": "Berita Acara: Peluncuran Portal GEOTIN & Evaluasi Media",
+      "subjudul": "Transformasi penyebaran informasi proker HMTG menjadi arsip digital terpadu.",
+      "tipe": "berita",
+      "kategori": "Internal",
+      "status": "completed",
+      "isFeatured": false,
+      "isRelevant": false,
+      "bidang": "Kominfo",
+      "penanggungJawab": "Rafif Ramadhan (Geodesi 2023)",
+      "tanggalMulai": "2026-08-22",
+      "tanggalSelesai": "2026-08-22",
+      "bulan": "Agustus",
+      "lokasi": "Sekretariat HMTG UNDIP, Gedung Teknik Geodesi",
+      "gambarUtama": "assets/images/alumni-talkshow.jpg",
+      "ringkasan": "Bidang Kominfo merampungkan standar dokumentasi berita acara serta arsitektur portal web GEOTIN sebagai pusat rujukan tunggal.",
+      "kontenLengkap": [
+        "Melalui rapat evaluasi tengah periode, Bidang Kominfo HMTG UNDIP menyepakati kebutuhan platform web ringan agar jadwal program kerja dan dokumentasi kegiatan tidak lagi tenggelam di linimasa media sosial.",
+        "Standar baru mencakup format ringkasan berita acara terstruktur, klasifikasi status kegiatan (Sedang Berjalan, Akan Datang, Selesai), serta penyimpanan arsip foto beresolusi terkompresi agar cepat diakses dari ponsel.",
+        "Portal GEOTIN versi 1.0 hadir dengan pendekatan modular sehingga tim admin dapat menambahkan entri baru secara konsisten melalui generator data terpandu."
+      ],
+      "dokumentasi": [
+        {
+          "url": "assets/images/alumni-talkshow.jpg",
+          "caption": "Diskusi evaluasi alur publikasi informasi bersama perwakilan seluruh bidang HMTG."
+        }
+      ],
+      "linkAksi": null
+    }
+  ]
+}
