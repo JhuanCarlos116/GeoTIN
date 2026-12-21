@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin JSON Generator — GEOTIN HMTG UNDIP (Lokal)</title>
+  <meta name="robots" content="noindex, nofollow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            geotin: {
+              yellow: '#FFD400',
+              cream: '#FFFBEB',
+              amber: '#FEF3C7',
+              violet: '#4C1D95',
+              electric: '#7C3AED',
+              blue: '#2563EB',
+              sky: '#DBEAFE',
+              ink: '#130F26'
+            }
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['"Space Grotesk"', '"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/geotin-mark.svg">
+</head>
+<body class="bg-soft-cream text-ink min-h-screen flex flex-col">
+  <header class="geotin-header">
+    <div class="geotin-container">
+      <div class="flex items-center justify-between h-[74px] gap-4">
+        <div class="flex items-center gap-3 text-white">
+          <img src="assets/logo/geotin-mark.svg" alt="Logo GEOTIN" class="w-10 h-10 rounded-xl border-2 border-[#FFD400]">
+          <div class="leading-tight">
+            <span class="font-display font-extrabold text-xl tracking-tight block">GEOTIN <span class="text-[#FFD400] text-sm">ADMIN</span></span>
+            <span class="font-mono-tech text-[10px] tracking-[0.14em] uppercase text-white/80 block font-bold">JSON Generator Lokal</span>
+          </div>
+        </div>
+        <a href="index.html" class="btn-pill btn-pill-yellow text-xs sm:text-sm py-2 px-4">
+          <i data-lucide="arrow-left" class="w-4 h-4" aria-hidden="true"></i>
+          Kembali ke Web Publik
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 py-10 md:py-14">
+    <div class="geotin-container space-y-8">
+      <!-- Intro Banner -->
+      <section class="editorial-card bg-vibrant-yellow p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="space-y-2 max-w-2xl">
+          <span class="inline-flex items-center gap-1.5 bg-[#4C1D95] text-white px-3 py-1 rounded-full font-mono-tech text-[11px] font-bold uppercase tracking-wider border border-[#130F26]">
+            Alat Bantu Tim Admin (Non-Publik)
+          </span>
+          <h1 class="font-display font-extrabold text-2xl sm:text-3xl text-ink">
+            Generator Kode Entri <code class="font-mono-tech text-xl bg-white/70 px-2 py-0.5 rounded-lg border border-[#130F26]">data/proker.json</code>
+          </h1>
+          <p class="text-sm sm:text-base text-ink/85">
+            Isi formulir di bawah ini untuk membuat potongan JSON valid tanpa risiko salah tanda koma atau kutip. Salin hasilnya dan tempel ke dalam array <strong>"items"</strong> di file <code>data/proker.json</code>.
+          </p>
+        </div>
+      </section>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Formulir Input -->
+        <form id="generator-form" class="lg:col-span-7 editorial-card bg-white p-6 sm:p-8 space-y-5">
+          <h2 class="font-display font-extrabold text-xl text-ink pb-3 border-b-2 border-[#130F26]/15 flex items-center gap-2">
+            <i data-lucide="file-plus-2" class="w-5 h-5 text-[#4C1D95]" aria-hidden="true"></i>
+            Detail Program Kerja / Berita Acara
+          </h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="sm:col-span-2 space-y-1.5">
+              <label for="f-judul" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Judul Kegiatan *</label>
+              <input id="f-judul" type="text" required class="geotin-input" placeholder="Contoh: Seminar Nasional Hidrografi 2027">
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="f-id" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">ID URL Unik (otomatis)</label>
+              <input id="f-id" type="text" required class="geotin-input font-mono-tech" placeholder="seminar-hidrografi-2027">
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="f-tipe" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Tipe Entri</label>
+              <select id="f-tipe" class="geotin-select">
+                <option value="proker">Program Kerja (proker)</option>
+                <option value="berita">Berita Acara (berita)</option>
+              </select>
+            </div>
+
+            <div class="sm:col-span-2 space-y-1.5">
+              <label for="f-subjudul" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Subjudul Singkat</label>
+              <input id="f-subjudul" type="text" class="geotin-input" placeholder="Satu kalimat ringkas pendukung headline">
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="f-status" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Status</label>
+              <select id="f-status" class="geotin-select">
+                <option value="upcoming">Akan Datang (upcoming)</option>
+                <option value="ongoing">Sedang Berjalan (ongoing)</option>
+                <option value="completed">Selesai / Berita Acara (completed)</option>
+              </select>
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="f-kategori" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Kategori</label>
+              <select id="f-kategori" class="geotin-select">
+                <option>Seminar &amp; Perayaan</option>
+                <option>Workshop</option>
+                <option>Pelatihan</option>
+                <option>Pengabdian</option>
+                <option>Kompetisi</option>
+                <option>Internal</option>
+                <option>Seminar</option>
+              </select>
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="f-bidang" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Bidang / Departemen</label>
+              <input id="f-bidang" type="text" class="geotin-input" list="bidang-suggestions" placeholder="Contoh: Riset & Keilmuan">
+              <datalist id="bidang-suggestions">
+                <option value="KMI & Acara">
+                <option value="Riset & Keilmuan">
+                <option value="Pengabdian Masyarakat">
+                <option value="PSDM">
+                <option value="Kominfo">
+                <option value="Kewirausahaan">
+                <option value="Advokasi & Kemahasiswaan">
+              </datalist>
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="f-pj" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Penanggung Jawab</label>
+              <input id="f-pj" type="text" class="geotin-input" placeholder="Nama PJ (Angkatan)">
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="f-mulai" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Tanggal Mulai *</label>
+              <input id="f-mulai" type="date" required class="geotin-input">
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="f-selesai" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Tanggal Selesai *</label>
+              <input id="f-selesai" type="date" required class="geotin-input">
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="f-bulan" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Bulan (otomatis dari Tgl Mulai)</label>
+              <select id="f-bulan" class="geotin-select">
+                <option>Januari</option><option>Februari</option><option>Maret</option><option>April</option>
+                <option>Mei</option><option>Juni</option><option>Juli</option><option>Agustus</option>
+                <option>September</option><option>Oktober</option><option>November</option><option>Desember</option>
+              </select>
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="f-lokasi" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Lokasi</label>
+              <input id="f-lokasi" type="text" class="geotin-input" placeholder="Contoh: Gedung Teknik Geodesi FT UNDIP">
+            </div>
+
+            <div class="sm:col-span-2 space-y-1.5">
+              <label for="f-gambar" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Path Gambar Utama</label>
+              <input id="f-gambar" type="text" class="geotin-input font-mono-tech" value="assets/images/geoversity-cover.jpg" placeholder="assets/images/nama-foto.jpg">
+              <p class="text-xs text-ink-muted">Simpan file foto (&lt; 500KB) terlebih dahulu di folder <code>assets/images/</code>.</p>
+            </div>
+
+            <div class="sm:col-span-2 space-y-1.5">
+              <label for="f-ringkasan" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Ringkasan Singkat (2 baris di kartu) *</label>
+              <textarea id="f-ringkasan" rows="2" required class="geotin-textarea" placeholder="Ringkasan padat mengenai tujuan atau hasil kegiatan..."></textarea>
+            </div>
+
+            <div class="sm:col-span-2 space-y-1.5">
+              <label for="f-konten" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Konten Lengkap (pisahkan paragraf dengan baris kosong)</label>
+              <textarea id="f-konten" rows="5" class="geotin-textarea" placeholder="Paragraf pertama...&#10;&#10;Paragraf kedua..."></textarea>
+            </div>
+
+            <div class="sm:col-span-2 space-y-1.5">
+              <label for="f-doc-raw" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Daftar Galeri Dokumentasi (1 baris = <code>path | caption</code>)</label>
+              <textarea id="f-doc-raw" rows="3" class="geotin-textarea font-mono-tech text-xs" placeholder="assets/images/doc-1.jpg | Pembukaan acara oleh Ketua Himpunan&#10;assets/images/doc-2.jpg | Sesi diskusi bersama peserta"></textarea>
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="f-cta-label" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">Label Tombol Aksi (opsional)</label>
+              <input id="f-cta-label" type="text" class="geotin-input" placeholder="Daftar Peserta / Guidebook">
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="f-cta-url" class="font-mono-tech text-xs font-bold uppercase text-ink-muted block">URL Tombol Aksi (opsional)</label>
+              <input id="f-cta-url" type="url" class="geotin-input" placeholder="https://...">
+            </div>
+
+            <div class="sm:col-span-2 flex flex-wrap gap-6 pt-2">
+              <label class="inline-flex items-center gap-2 font-semibold text-sm cursor-pointer">
+                <input id="f-featured" type="checkbox" class="w-4 h-4 accent-[#4C1D95]">
+                Jadikan Sorotan Utama Hero (<code>isFeatured</code>)
+              </label>
+              <label class="inline-flex items-center gap-2 font-semibold text-sm cursor-pointer">
+                <input id="f-relevant" type="checkbox" class="w-4 h-4 accent-[#2563EB]">
+                Tampilkan di Kartu Bento Biru (<code>isRelevant</code>)
+              </label>
+            </div>
+          </div>
+
+          <div class="pt-4 flex flex-wrap gap-3">
+            <button type="submit" class="btn-pill btn-pill-violet">
+              <i data-lucide="code-2" class="w-4 h-4" aria-hidden="true"></i>
+              Generate Kode JSON
+            </button>
+            <button type="reset" id="btn-reset-form" class="btn-pill btn-pill-white">
+              Bersihkan Form
+            </button>
+          </div>
+        </form>
+
+        <!-- Output JSON -->
+        <aside class="lg:col-span-5 space-y-4 lg:sticky lg:top-[96px]">
+          <div class="editorial-card bg-white p-6 space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-display font-extrabold text-lg text-ink">Hasil Kode JSON</h2>
+              <button id="btn-copy-json" type="button" class="btn-pill btn-pill-yellow text-xs py-1.5 px-3.5">
+                <i data-lucide="copy" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                Salin JSON
+              </button>
+            </div>
+            <pre id="json-output" class="json-output-box p-4 max-h-[520px] overflow-y-auto">// Isi form di sebelah kiri lalu klik "Generate Kode JSON"</pre>
+            <div class="bg-[#DBEAFE] border-2 border-[#130F26] rounded-2xl p-4 text-xs text-ink space-y-1.5">
+              <p class="font-display font-bold">Cara Memasang ke Website:</p>
+              <ol class="list-decimal pl-4 space-y-1">
+                <li>Klik <strong>Salin JSON</strong>.</li>
+                <li>Buka file <code>data/proker.json</code> di VS Code.</li>
+                <li>Tempel di bagian paling atas array <code>"items": [ ... ]</code> (tambahkan koma setelah kurung kurawal penutup jika masih ada item di bawahnya).</li>
+                <li>Simpan file &amp; <em>push</em> ke GitHub / Netlify.</li>
+              </ol>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/data-loader.js"></script>
+  <script>
+    (function () {
+      const MONTHS = ['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+      const form = document.getElementById('generator-form');
+      const output = document.getElementById('json-output');
+      const judulInput = document.getElementById('f-judul');
+      const idInput = document.getElementById('f-id');
+      const mulaiInput = document.getElementById('f-mulai');
+      const selesaiInput = document.getElementById('f-selesai');
+      const bulanSelect = document.getElementById('f-bulan');
+      const copyBtn = document.getElementById('btn-copy-json');
+      let lastGenerated = '';
+
+      function slugify(text) {
+        return String(text || '')
+          .toLowerCase()
+          .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+          .replace(/[^a-z0-9]+/g, '-')
+          .replace(/^-+|-+$/g, '')
+          .slice(0, 60);
+      }
+
+      let idManuallyEdited = false;
+      idInput.addEventListener('input', () => { idManuallyEdited = true; });
+      judulInput.addEventListener('input', () => {
+        if (!idManuallyEdited) {
+          idInput.value = slugify(judulInput.value);
+        }
+      });
+
+      mulaiInput.addEventListener('change', () => {
+        if (mulaiInput.value) {
+          const parts = mulaiInput.value.split('-').map(Number);
+          if (parts.length === 3 && !Number.isNaN(parts[1])) {
+            bulanSelect.value = MONTHS[parts[1] - 1] || 'Januari';
+          }
+          if (!selesaiInput.value) {
+            selesaiInput.value = mulaiInput.value;
+          }
+        }
+      });
+
+      function buildObject() {
+        const kontenRaw = document.getElementById('f-konten').value.trim();
+        const kontenLengkap = kontenRaw
+          ? kontenRaw.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean)
+          : [document.getElementById('f-ringkasan').value.trim()];
+
+        const docRaw = document.getElementById('f-doc-raw').value.trim();
+        const gambarUtama = document.getElementById('f-gambar').value.trim() || 'assets/images/geoversity-cover.jpg';
+        const dokumentasi = docRaw
+          ? docRaw.split('\n').map((line) => {
+              const [url, ...rest] = line.split('|');
+              return {
+                url: (url || '').trim(),
+                caption: rest.join('|').trim() || judulInput.value.trim()
+              };
+            }).filter((d) => d.url)
+          : [{ url: gambarUtama, caption: judulInput.value.trim() }];
+
+        const ctaLabel = document.getElementById('f-cta-label').value.trim();
+        const ctaUrl = document.getElementById('f-cta-url').value.trim();
+
+        return {
+          id: idInput.value.trim() || slugify(judulInput.value) || 'proker-baru',
+          judul: judulInput.value.trim(),
+          subjudul: document.getElementById('f-subjudul').value.trim() || document.getElementById('f-ringkasan').value.trim(),
+          tipe: document.getElementById('f-tipe').value,
+          kategori: document.getElementById('f-kategori').value,
+          status: document.getElementById('f-status').value,
+          isFeatured: document.getElementById('f-featured').checked,
+          isRelevant: document.getElementById('f-relevant').checked,
+          bidang: document.getElementById('f-bidang').value.trim() || 'KMI & Acara',
+          penanggungJawab: document.getElementById('f-pj').value.trim() || 'Tim Pengurus HMTG UNDIP',
+          tanggalMulai: mulaiInput.value,
+          tanggalSelesai: selesaiInput.value || mulaiInput.value,
+          bulan: bulanSelect.value,
+          lokasi: document.getElementById('f-lokasi').value.trim() || 'Kampus FT UNDIP, Tembalang',
+          gambarUtama,
+          ringkasan: document.getElementById('f-ringkasan').value.trim(),
+          kontenLengkap,
+          dokumentasi,
+          linkAksi: ctaUrl ? { label: ctaLabel || 'Buka Tautan Resmi', url: ctaUrl } : null
+        };
+      }
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const obj = buildObject();
+        lastGenerated = JSON.stringify(obj, null, 2);
+        output.textContent = lastGenerated;
+        window.Geotin?.showToast('Kode JSON valid berhasil dibuat!');
+      });
+
+      document.getElementById('btn-reset-form').addEventListener('click', () => {
+        idManuallyEdited = false;
+        lastGenerated = '';
+        output.textContent = '// Isi form di sebelah kiri lalu klik "Generate Kode JSON"';
+      });
+
+      copyBtn.addEventListener('click', async () => {
+        if (!lastGenerated) {
+          window.Geotin?.showToast('Klik "Generate Kode JSON" terlebih dahulu.');
+          return;
+        }
+        try {
+          await navigator.clipboard.writeText(lastGenerated);
+          window.Geotin?.showToast('Kode JSON berhasil disalin ke clipboard!');
+        } catch (err) {
+          const temp = document.createElement('textarea');
+          temp.value = lastGenerated;
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand('copy');
+          temp.remove();
+          window.Geotin?.showToast('Kode JSON berhasil disalin!');
+        }
+      });
+
+      window.Geotin?.refreshIcons();
+    })();
+  </script>
+</body>
+</html>

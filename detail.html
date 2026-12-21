@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Detail Program Kerja dan Berita Acara HMTG UNDIP di portal GEOTIN.">
+  <title>Detail Kegiatan — GEOTIN HMTG UNDIP</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            geotin: {
+              yellow: '#FFD400',
+              cream: '#FFFBEB',
+              amber: '#FEF3C7',
+              violet: '#4C1D95',
+              electric: '#7C3AED',
+              blue: '#2563EB',
+              sky: '#DBEAFE',
+              ink: '#130F26'
+            }
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['"Space Grotesk"', '"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/geotin-mark.svg">
+</head>
+<body class="bg-soft-cream text-ink min-h-screen flex flex-col">
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- Header -->
+  <header class="geotin-header">
+    <div class="geotin-container">
+      <div class="flex items-center justify-between h-[74px] gap-4">
+        <a href="index.html" class="flex items-center gap-3 text-white no-underline group shrink-0">
+          <img src="assets/logo/geotin-mark.svg" alt="Logo GEOTIN" class="w-10 h-10 rounded-xl border-2 border-[#FFD400] transition-transform duration-200 group-hover:-rotate-6">
+          <div class="leading-tight">
+            <span class="font-display font-extrabold text-xl tracking-tight block">GEOTIN</span>
+            <span class="font-mono-tech text-[10px] tracking-[0.16em] uppercase text-[#FFD400] block font-bold">HMTG UNDIP</span>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-1" aria-label="Navigasi Utama">
+          <a href="index.html" class="nav-link">Beranda</a>
+          <a href="timeline.html" class="nav-link">Timeline</a>
+          <a href="dokumentasi.html" class="nav-link">Dokumentasi</a>
+          <a href="index.html#info-lain" class="nav-link">Info Lain</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="timeline.html?status=ongoing" class="hidden sm:inline-flex btn-pill btn-pill-yellow text-xs sm:text-sm py-2 px-4">
+            <span>Agenda Bulan Ini</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4" aria-hidden="true"></i>
+          </a>
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white border border-white/25 cursor-pointer"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobile-nav-panel"
+          >
+            <i data-lucide="menu" class="w-5 h-5" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-nav-panel" class="mobile-nav-panel md:hidden">
+      <nav class="geotin-container py-4 flex flex-col gap-2" aria-label="Navigasi Mobile">
+        <a href="index.html" class="nav-link justify-between"><span>Beranda</span><i data-lucide="chevron-right" class="w-4 h-4" aria-hidden="true"></i></a>
+        <a href="timeline.html" class="nav-link justify-between"><span>Timeline</span><i data-lucide="chevron-right" class="w-4 h-4" aria-hidden="true"></i></a>
+        <a href="dokumentasi.html" class="nav-link justify-between"><span>Dokumentasi</span><i data-lucide="chevron-right" class="w-4 h-4" aria-hidden="true"></i></a>
+        <a href="index.html#info-lain" class="nav-link justify-between"><span>Info Lain</span><i data-lucide="chevron-right" class="w-4 h-4" aria-hidden="true"></i></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="flex-1">
+    <!-- Konten Detail Dinamis (diisi oleh js/detail.js) -->
+    <div id="detail-root">
+      <div class="geotin-container py-20 text-center">
+        <p class="font-display font-bold text-xl text-ink-muted">Memuat detail kegiatan...</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Native Dialog Lightbox -->
+  <dialog id="photo-lightbox" class="geotin-lightbox" aria-label="Pratinjau foto dokumentasi">
+    <div class="flex items-center justify-between gap-4 px-5 py-3.5 bg-[#130F26] border-b border-white/15">
+      <p id="lightbox-counter" class="font-mono-tech text-xs font-bold uppercase tracking-wider text-[#FFD400]">1 / 1</p>
+      <button
+        id="lightbox-close"
+        type="button"
+        class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/15 hover:bg-[#FFD400] hover:text-[#130F26] text-white text-xs font-bold cursor-pointer border-0 transition-colors"
+        aria-label="Tutup lightbox"
+      >
+        <i data-lucide="x" class="w-4 h-4" aria-hidden="true"></i>
+        Tutup
+      </button>
+    </div>
+    <div class="relative flex-1 flex items-center justify-center bg-black/90 p-3 sm:p-6 min-h-[300px] max-h-[70vh]">
+      <button
+        id="lightbox-prev"
+        type="button"
+        class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#FFD400] text-[#130F26] border-2 border-[#130F26] flex items-center justify-center cursor-pointer hover:scale-105 transition-transform z-10"
+        aria-label="Foto sebelumnya"
+      >
+        <i data-lucide="chevron-left" class="w-6 h-6" aria-hidden="true"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="" class="max-h-[64vh] max-w-full w-auto object-contain rounded-xl">
+      <button
+        id="lightbox-next"
+        type="button"
+        class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#FFD400] text-[#130F26] border-2 border-[#130F26] flex items-center justify-center cursor-pointer hover:scale-105 transition-transform z-10"
+        aria-label="Foto berikutnya"
+      >
+        <i data-lucide="chevron-right" class="w-6 h-6" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="px-6 py-4 bg-[#130F26] border-t border-white/15">
+      <p id="lightbox-caption" class="text-sm text-white/90 text-center"></p>
+    </div>
+  </dialog>
+
+  <!-- Footer -->
+  <footer class="geotin-footer mt-auto">
+    <div class="geotin-container py-10">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <img src="assets/logo/geotin-mark.svg" alt="Logo GEOTIN" class="w-9 h-9 rounded-lg border-2 border-[#FFD400]">
+          <span class="font-display font-extrabold text-lg">GEOTIN <span class="text-[#FFD400] text-xs font-mono-tech ml-1">HMTG UNDIP</span></span>
+        </div>
+        <div class="flex flex-wrap items-center gap-5 text-sm">
+          <a href="index.html" class="text-white/85 hover:text-[#FFD400] no-underline">Beranda</a>
+          <a href="timeline.html" class="text-white/85 hover:text-[#FFD400] no-underline">Timeline</a>
+          <a href="dokumentasi.html" class="text-white/85 hover:text-[#FFD400] no-underline">Dokumentasi</a>
+        </div>
+      </div>
+      <p class="text-center sm:text-left text-xs text-white/65 font-mono-tech mt-6 pt-5 border-t border-white/15">
+        &copy; <span data-current-year>2026</span> GEOTIN &mdash; Himpunan Mahasiswa Teknik Geodesi UNDIP.
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/detail.js"></script>
+</body>
+</html>

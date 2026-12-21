@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GEOTIN — Portal Informasi, Timeline, dan Dokumentasi Program Kerja Himpunan Mahasiswa Teknik Geodesi Universitas Diponegoro (HMTG UNDIP).">
+  <title>GEOTIN — Portal Program Kerja &amp; Berita Acara HMTG UNDIP</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            geotin: {
+              yellow: '#FFD400',
+              cream: '#FFFBEB',
+              amber: '#FEF3C7',
+              violet: '#4C1D95',
+              electric: '#7C3AED',
+              blue: '#2563EB',
+              sky: '#DBEAFE',
+              ink: '#130F26'
+            }
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['"Space Grotesk"', '"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom Design System -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/geotin-mark.svg">
+</head>
+<body class="bg-soft-cream text-ink min-h-screen flex flex-col">
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- Top Navigation Bar (Sticky, Deep Violet) -->
+  <header class="geotin-header">
+    <div class="geotin-container">
+      <div class="flex items-center justify-between h-[74px] gap-4">
+        <!-- Brand -->
+        <a href="index.html" class="flex items-center gap-3 text-white no-underline group shrink-0">
+          <img src="assets/logo/geotin-mark.svg" alt="Logo GEOTIN" class="w-10 h-10 rounded-xl border-2 border-[#FFD400] transition-transform duration-200 group-hover:-rotate-6">
+          <div class="leading-tight">
+            <span class="font-display font-extrabold text-xl tracking-tight block">GEOTIN</span>
+            <span class="font-mono-tech text-[10px] tracking-[0.16em] uppercase text-[#FFD400] block font-bold">HMTG UNDIP</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-1" aria-label="Navigasi Utama">
+          <a href="index.html" class="nav-link is-active" aria-current="page">Beranda</a>
+          <a href="timeline.html" class="nav-link">Timeline</a>
+          <a href="dokumentasi.html" class="nav-link">Dokumentasi</a>
+          <a href="#info-lain" class="nav-link">Info Lain</a>
+        </nav>
+
+        <!-- Right CTA & Mobile Menu Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="timeline.html?status=ongoing" class="hidden sm:inline-flex btn-pill btn-pill-yellow text-xs sm:text-sm py-2 px-4">
+            <span>Agenda Bulan Ini</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4" aria-hidden="true"></i>
+          </a>
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white border border-white/25 cursor-pointer"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobile-nav-panel"
+          >
+            <i data-lucide="menu" class="w-5 h-5" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div id="mobile-nav-panel" class="mobile-nav-panel md:hidden">
+      <nav class="geotin-container py-4 flex flex-col gap-2" aria-label="Navigasi Mobile">
+        <a href="index.html" class="nav-link is-active justify-between" aria-current="page">
+          <span>Beranda</span>
+          <i data-lucide="chevron-right" class="w-4 h-4" aria-hidden="true"></i>
+        </a>
+        <a href="timeline.html" class="nav-link justify-between">
+          <span>Timeline</span>
+          <i data-lucide="chevron-right" class="w-4 h-4" aria-hidden="true"></i>
+        </a>
+        <a href="dokumentasi.html" class="nav-link justify-between">
+          <span>Dokumentasi</span>
+          <i data-lucide="chevron-right" class="w-4 h-4" aria-hidden="true"></i>
+        </a>
+        <a href="#info-lain" class="nav-link justify-between">
+          <span>Info Lain</span>
+          <i data-lucide="chevron-right" class="w-4 h-4" aria-hidden="true"></i>
+        </a>
+        <a href="timeline.html?status=ongoing" class="btn-pill btn-pill-yellow mt-2 w-full">
+          <span>Agenda Bulan Ini</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4" aria-hidden="true"></i>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="flex-1">
+    <!-- 1. HERO SECTION — Solid Vibrant Yellow Color-Blocking -->
+    <section class="hero-section hero-grid-pattern" aria-label="Sorotan Program Kerja Terbaru">
+      <div class="geotin-container py-12 md:py-16 lg:py-20">
+        <div id="hero-content" class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+          <!-- Placeholder Skeleton (diisi oleh js/home.js) -->
+          <div class="lg:col-span-5 space-y-4">
+            <div class="h-7 w-40 rounded-full bg-black/10"></div>
+            <div class="h-14 w-full rounded-2xl bg-black/10"></div>
+            <div class="h-14 w-4/5 rounded-2xl bg-black/10"></div>
+            <div class="h-6 w-full rounded-xl bg-black/10"></div>
+          </div>
+          <div class="lg:col-span-4 flex justify-center">
+            <div class="hero-circle-stage rounded-full bg-black/10"></div>
+          </div>
+          <div class="lg:col-span-3">
+            <div class="h-44 rounded-full bg-black/10"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Announcement Strip -->
+    <section class="bg-ink text-white border-b-2 border-[#130F26]" style="background-color:#130F26;" aria-label="Pengumuman Cepat">
+      <div class="geotin-container py-3 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <span class="inline-flex items-center gap-1.5 bg-[#FFD400] text-[#130F26] px-2.5 py-0.5 rounded-full font-mono-tech text-[11px] font-bold uppercase tracking-wider shrink-0">
+            <i data-lucide="megaphone" class="w-3.5 h-3.5" aria-hidden="true"></i>
+            Pengumuman
+          </span>
+          <p id="quick-announcement" class="text-sm font-medium text-white/95 truncate">
+            Memuat informasi terbaru HMTG UNDIP...
+          </p>
+        </div>
+        <a href="timeline.html" class="font-mono-tech text-xs font-bold uppercase tracking-wider text-[#FFD400] hover:underline shrink-0 inline-flex items-center gap-1">
+          Cek Jadwal <i data-lucide="arrow-right" class="w-3.5 h-3.5" aria-hidden="true"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. BENTO GRID SECTION — Proker Relevan (60%) & Statistik Progres (40%) -->
+    <section class="py-14 md:py-16 bg-soft-cream" aria-labelledby="heading-bento">
+      <div class="geotin-container">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+          <div>
+            <p class="font-mono-tech text-xs font-bold uppercase tracking-[0.16em] text-[#4C1D95] mb-1">Sorotan Aktif</p>
+            <h2 id="heading-bento" class="font-display font-extrabold text-3xl md:text-4xl text-ink">
+              Relevan &amp; Progres Periode
+            </h2>
+          </div>
+          <a href="dokumentasi.html" class="font-display font-bold text-sm text-[#4C1D95] hover:text-[#2563EB] inline-flex items-center gap-1 underline underline-offset-4">
+            Lihat Semua Arsip
+            <i data-lucide="arrow-up-right" class="w-4 h-4" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div id="bento-content" class="bento-grid">
+          <div class="h-80 rounded-[24px] bg-[#2563EB]/20 border-2 border-[#130F26]"></div>
+          <div class="h-80 rounded-[24px] bg-[#EDE9FE] border-2 border-[#130F26]"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE TIMELINE STRIP -->
+    <section id="agenda-timeline" class="py-14 md:py-16 bg-soft-amber border-y-[3px] border-[#130F26]" aria-labelledby="heading-timeline">
+      <div class="geotin-container">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+          <div>
+            <p class="font-mono-tech text-xs font-bold uppercase tracking-[0.16em] text-[#2563EB] mb-1">Linimasa Kegiatan</p>
+            <h2 id="heading-timeline" class="font-display font-extrabold text-3xl md:text-4xl text-ink">
+              Pilihan Timeline Proker
+            </h2>
+          </div>
+
+          <!-- Quick Status Filter Tabs -->
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter status timeline">
+            <button type="button" class="filter-tab is-active" data-status-filter="all" role="tab" aria-selected="true">Semua</button>
+            <button type="button" class="filter-tab" data-status-filter="ongoing" role="tab" aria-selected="false">Sedang Berjalan</button>
+            <button type="button" class="filter-tab" data-status-filter="upcoming" role="tab" aria-selected="false">Akan Datang</button>
+            <button type="button" class="filter-tab" data-status-filter="completed" role="tab" aria-selected="false">Selesai</button>
+          </div>
+        </div>
+
+        <div id="timeline-strip-container" class="timeline-strip-grid">
+          <!-- Diisi oleh js/home.js -->
+        </div>
+
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t-2 border-dashed border-[#130F26]/25">
+          <div class="flex flex-wrap items-center gap-4 text-xs font-mono-tech font-bold uppercase tracking-wider text-ink-muted">
+            <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-[#FFD400] border border-[#130F26]"></span> Berjalan</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-[#2563EB] border border-[#130F26]"></span> Mendatang</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-[#4C1D95] border border-[#130F26]"></span> Selesai</span>
+          </div>
+          <a href="timeline.html" class="btn-pill btn-pill-violet">
+            <span>Buka Timeline Lengkap</span>
+            <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FEED BERITA ACARA & DOKUMENTASI TERBARU -->
+    <section class="py-14 md:py-20 bg-soft-cream" aria-labelledby="heading-berita">
+      <div class="geotin-container">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+          <div>
+            <p class="font-mono-tech text-xs font-bold uppercase tracking-[0.16em] text-[#7C3AED] mb-1">Arsip Kegiatan</p>
+            <h2 id="heading-berita" class="font-display font-extrabold text-3xl md:text-4xl text-ink">
+              Berita Acara &amp; Dokumentasi Terbaru
+            </h2>
+          </div>
+          <a href="dokumentasi.html" class="btn-pill btn-pill-blue">
+            <span>Semua Dokumentasi</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div id="berita-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Diisi oleh js/home.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PAPAN INFORMASI LAIN (Quick Info / Notice Bar) -->
+    <section id="info-lain" class="py-14 bg-sky-soft border-t-[3px] border-[#130F26]" aria-labelledby="heading-info">
+      <div class="geotin-container">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+          <div>
+            <p class="font-mono-tech text-xs font-bold uppercase tracking-[0.16em] text-[#2563EB] mb-1">Notice Board</p>
+            <h2 id="heading-info" class="font-display font-extrabold text-2xl md:text-3xl text-ink">
+              Papan Informasi Lain
+            </h2>
+          </div>
+          <span class="inline-flex items-center gap-2 text-xs font-mono-tech font-bold uppercase px-3 py-1 rounded-full bg-white border-2 border-[#130F26]">
+            <i data-lucide="info" class="w-3.5 h-3.5 text-[#2563EB]" aria-hidden="true"></i>
+            Non-Proker &amp; Layanan
+          </span>
+        </div>
+
+        <div id="info-lain-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <!-- Diisi oleh js/home.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. FOOTER — Solid Deep Violet -->
+  <footer class="geotin-footer">
+    <div class="geotin-container py-12 md:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/15">
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <img src="assets/logo/geotin-mark.svg" alt="Logo GEOTIN" class="w-11 h-11 rounded-xl border-2 border-[#FFD400]">
+            <img src="assets/logo/hmtg-mark.svg" alt="Logo HMTG UNDIP" class="w-11 h-11 rounded-full border-2 border-white">
+            <div class="leading-tight ml-1">
+              <p class="font-display font-extrabold text-2xl tracking-tight text-white">GEOTIN</p>
+              <p class="font-mono-tech text-[11px] tracking-[0.14em] uppercase text-[#FFD400] font-bold">HMTG UNDIP</p>
+            </div>
+          </div>
+          <p class="text-white/80 text-sm leading-relaxed max-w-md">
+            Portal informasi terpadu (<em>single source of truth</em>) untuk program kerja, timeline kegiatan, dan arsip berita acara Himpunan Mahasiswa Teknik Geodesi Universitas Diponegoro.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-3">
+          <h3 class="font-mono-tech text-xs font-bold uppercase tracking-[0.16em] text-[#FFD400]">Navigasi Cepat</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html" class="text-white/85 hover:text-[#FFD400] no-underline transition-colors">Beranda Utama</a></li>
+            <li><a href="timeline.html" class="text-white/85 hover:text-[#FFD400] no-underline transition-colors">Timeline Proker Lengkap</a></li>
+            <li><a href="dokumentasi.html" class="text-white/85 hover:text-[#FFD400] no-underline transition-colors">Berita Acara &amp; Dokumentasi</a></li>
+            <li><a href="#info-lain" class="text-white/85 hover:text-[#FFD400] no-underline transition-colors">Papan Informasi Lain</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 space-y-3">
+          <h3 class="font-mono-tech text-xs font-bold uppercase tracking-[0.16em] text-[#FFD400]">Kontak &amp; Sekretariat</h3>
+          <ul class="space-y-2.5 text-sm text-white/85">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-[#FFD400] shrink-0 mt-1" aria-hidden="true"></i>
+              <span>Gedung Teknik Geodesi, Fakultas Teknik Universitas Diponegoro, Tembalang, Semarang</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="mail" class="w-4 h-4 text-[#FFD400] shrink-0" aria-hidden="true"></i>
+              <span id="footer-email">media@hmtg-undip.example</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="instagram" class="w-4 h-4 text-[#FFD400] shrink-0" aria-hidden="true"></i>
+              <span id="footer-ig">@hmtgundip</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/70 font-mono-tech">
+        <p>&copy; <span data-current-year>2026</span> GEOTIN &mdash; Himpunan Mahasiswa Teknik Geodesi UNDIP.</p>
+        <p class="inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-[#FFD400]"></span>
+          Solid Vibrant Editorial &bull; v1.0 MVP
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
